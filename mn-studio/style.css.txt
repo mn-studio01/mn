@@ -1,0 +1,37 @@
+body {
+  font-family: serif;
+  background: #f5f1eb;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: beige;
+}
+
+.hero {
+  height: 300px;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.products {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+button {
+  background: #d6c2a1;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}

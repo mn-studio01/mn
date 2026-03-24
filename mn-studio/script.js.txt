@@ -1,0 +1,14 @@
+let cart = [];
+let total = 0;
+
+function addToCart(name, price) {
+  cart.push({ name, price });
+  total += price;
+
+  document.getElementById("cart-items").innerHTML += `<li>${name} - Rs.${price}</li>`;
+  document.getElementById("total").innerText = total;
+}
+
+function scrollToShop() {
+  document.getElementById("shop").scrollIntoView();
+}
